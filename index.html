@@ -57,28 +57,15 @@
             pointer-events: none;
         }
 
-        .splash-logos-row {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 16px;
-            margin-bottom: 18px;
-        }
-
         .splash-logo {
-            width: 96px;
-            height: 96px;
+            width: 105px;
+            height: 105px;
             border-radius: 50%;
             object-fit: cover;
             border: 3px solid #f59e0b;
             box-shadow: 0 0 35px rgba(245, 158, 11, 0.45);
+            margin-bottom: 18px;
             animation: pulseScale 1.4s ease-in-out infinite alternate;
-        }
-
-        .splash-logo.secondary {
-            border-color: #fb923c;
-            box-shadow: 0 0 30px rgba(234, 88, 12, 0.4);
-            animation-delay: 0.25s;
         }
 
         .splash-title {
@@ -141,28 +128,16 @@
             text-align: center;
         }
 
-        .home-logos-row {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 14px;
-            margin-bottom: 15px;
-        }
-
         .brand-logo-img {
-            width: 96px;
-            height: 96px;
+            width: 105px;
+            height: 105px;
+            margin: 0 auto 15px;
             border-radius: 50%;
             object-fit: cover;
             display: block;
             border: 3px solid #f59e0b;
             box-shadow: 0 10px 25px rgba(245, 158, 11, 0.35);
             background-color: #1e293b;
-        }
-
-        .brand-logo-img.secondary {
-            border-color: #fb923c;
-            box-shadow: 0 10px 25px rgba(234, 88, 12, 0.3);
         }
 
         .brand-title {
@@ -429,10 +404,7 @@
 
     <!-- شاشة الترحيب -->
     <div class="welcome-splash" id="welcomeSplash">
-        <div class="splash-logos-row">
-            <img src="lymar.jpg" alt="شعار قصر الديكور الأول" class="splash-logo">
-            <img src="kasr-logo.jpg" alt="شعار قصر الديكور الثاني" class="splash-logo secondary">
-        </div>
+        <img src="qsr.jpg" alt="شعار قصر الديكور" class="splash-logo">
         <div class="splash-title">قصر الديكور</div>
         <div class="splash-sub">أهلاً وسهلاً بكم</div>
         <div class="splash-loader-track" aria-hidden="true">
@@ -441,10 +413,7 @@
     </div>
 
     <div class="container">
-        <div class="home-logos-row">
-            <img src="lymar.jpg" alt="شعار محل قصر الديكور الأول" class="brand-logo-img">
-            <img src="kasr-logo.jpg" alt="شعار محل قصر الديكور الثاني" class="brand-logo-img secondary">
-        </div>
+        <img src="qsr.jpg" alt="شعار محل قصر الديكور" class="brand-logo-img">
         <h1 class="brand-title">قصر الديكور</h1>
         <p class="brand-subtitle">أهلاً بكم في المنصة الرسمية لمحل قصر الديكور</p>
 
